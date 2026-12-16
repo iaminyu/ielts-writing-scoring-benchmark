@@ -958,5 +958,981 @@
   "iterations": 10000,
   "seed": 20260830,
   "method": "paired percentile"
+ },
+ "december_2026": {
+  "columns": {
+   "ielts_writing_practice": [
+    "ielts_writing_practice_2026_12_run1",
+    "ielts_writing_practice_2026_12_run2",
+    "ielts_writing_practice_2026_12_run3"
+   ],
+   "ieltswritingchecker_org": [
+    "ieltswritingchecker_org"
+   ],
+   "chatgpt": [
+    "chatgpt_2026_12"
+   ],
+   "engnovate": [
+    "engnovate"
+   ],
+   "writing9": [
+    "writing9"
+   ]
+  },
+  "note": "IELTS Writing Practice figures are the mean of its three December runs; in the paired comparisons its error on a response is the mean of its three absolute errors. ChatGPT uses chatgpt_2026_12. The other platforms keep their August scores.",
+  "platforms": {
+   "ielts_writing_practice": {
+    "all": {
+     "n": 97,
+     "mae": 0.4707903780068728,
+     "bias": -0.027491408934707903,
+     "exact": 32.666666666666664,
+     "within_0_5": 75.33333333333333,
+     "within_1_0": 91.66666666666667,
+     "more_than_1_0": 5.333333333333333
+    },
+    "task_1": {
+     "n": 51,
+     "mae": 0.45098039215686275,
+     "bias": -0.0588235294117647,
+     "exact": 17.0,
+     "within_0_5": 41.0,
+     "within_1_0": 49.0,
+     "more_than_1_0": 2.0
+    },
+    "task_2": {
+     "n": 46,
+     "mae": 0.49275362318840576,
+     "bias": 0.007246376811594203,
+     "exact": 15.666666666666666,
+     "within_0_5": 34.333333333333336,
+     "within_1_0": 42.666666666666664,
+     "more_than_1_0": 3.3333333333333335
+    },
+    "academic": {
+     "n": 54,
+     "mae": 0.4753086419753087,
+     "bias": -0.018518518518518517,
+     "exact": 20.333333333333332,
+     "within_0_5": 40.333333333333336,
+     "within_1_0": 50.0,
+     "more_than_1_0": 4.0
+    },
+    "general_training": {
+     "n": 43,
+     "mae": 0.46511627906976744,
+     "bias": -0.03875968992248062,
+     "exact": 12.333333333333334,
+     "within_0_5": 35.0,
+     "within_1_0": 41.666666666666664,
+     "more_than_1_0": 1.3333333333333333
+    },
+    "recent_cambridge_20_21": {
+     "n": 32,
+     "mae": 0.3645833333333333,
+     "bias": -0.0625,
+     "exact": 11.666666666666666,
+     "within_0_5": 29.333333333333332,
+     "within_1_0": 31.666666666666668,
+     "more_than_1_0": 0.3333333333333333
+    },
+    "by_source": {
+     "Cambridge IELTS 18 Academic": {
+      "n": 2,
+      "mae": 0.25,
+      "bias": 0.25,
+      "exact": 1.0,
+      "within_0_5": 2.0,
+      "within_1_0": 2.0,
+      "more_than_1_0": 0.0
+     },
+     "Cambridge IELTS 19 Academic": {
+      "n": 8,
+      "mae": 0.6041666666666666,
+      "bias": -0.020833333333333332,
+      "exact": 2.0,
+      "within_0_5": 6.0,
+      "within_1_0": 6.333333333333333,
+      "more_than_1_0": 1.6666666666666667
+     },
+     "Cambridge IELTS 19 General Training": {
+      "n": 8,
+      "mae": 0.4583333333333333,
+      "bias": 0.041666666666666664,
+      "exact": 2.3333333333333335,
+      "within_0_5": 6.333333333333333,
+      "within_1_0": 8.0,
+      "more_than_1_0": 0.0
+     },
+     "Cambridge IELTS 20 Academic": {
+      "n": 8,
+      "mae": 0.1875,
+      "bias": -0.10416666666666667,
+      "exact": 5.0,
+      "within_0_5": 8.0,
+      "within_1_0": 8.0,
+      "more_than_1_0": 0.0
+     },
+     "Cambridge IELTS 20 General Training": {
+      "n": 8,
+      "mae": 0.3541666666666667,
+      "bias": 0.22916666666666666,
+      "exact": 2.6666666666666665,
+      "within_0_5": 7.666666666666667,
+      "within_1_0": 8.0,
+      "more_than_1_0": 0.0
+     },
+     "Cambridge IELTS 21 Academic": {
+      "n": 8,
+      "mae": 0.3958333333333333,
+      "bias": -0.1875,
+      "exact": 2.6666666666666665,
+      "within_0_5": 7.0,
+      "within_1_0": 8.0,
+      "more_than_1_0": 0.0
+     },
+     "Cambridge IELTS 21 General Training": {
+      "n": 8,
+      "mae": 0.5208333333333334,
+      "bias": -0.1875,
+      "exact": 1.3333333333333333,
+      "within_0_5": 6.666666666666667,
+      "within_1_0": 7.666666666666667,
+      "more_than_1_0": 0.3333333333333333
+     },
+     "IELTS.org Academic Writing sample tasks (2023)": {
+      "n": 12,
+      "mae": 0.611111111111111,
+      "bias": -0.47222222222222227,
+      "exact": 4.333333333333333,
+      "within_0_5": 6.333333333333333,
+      "within_1_0": 10.666666666666666,
+      "more_than_1_0": 1.3333333333333333
+     },
+     "IELTS.org General Training Writing sample tasks (2023)": {
+      "n": 11,
+      "mae": 0.6515151515151515,
+      "bias": -0.19696969696969693,
+      "exact": 2.3333333333333335,
+      "within_0_5": 6.333333333333333,
+      "within_1_0": 10.0,
+      "more_than_1_0": 1.0
+     },
+     "IELTS.org computer-delivered Academic Writing samples": {
+      "n": 4,
+      "mae": 0.4583333333333333,
+      "bias": 0.4583333333333333,
+      "exact": 2.0,
+      "within_0_5": 2.3333333333333335,
+      "within_1_0": 4.0,
+      "more_than_1_0": 0.0
+     },
+     "Official IELTS Practice Materials Volume 1": {
+      "n": 10,
+      "mae": 0.4166666666666667,
+      "bias": 0.21666666666666667,
+      "exact": 4.0,
+      "within_0_5": 7.666666666666667,
+      "within_1_0": 10.0,
+      "more_than_1_0": 0.0
+     },
+     "Official IELTS Practice Materials Volume 2": {
+      "n": 10,
+      "mae": 0.45,
+      "bias": 0.25,
+      "exact": 3.0,
+      "within_0_5": 9.0,
+      "within_1_0": 9.0,
+      "more_than_1_0": 1.0
+     }
+    }
+   },
+   "ieltswritingchecker_org": {
+    "all": {
+     "n": 97,
+     "mae": 0.5670103092783505,
+     "bias": -0.38144329896907214,
+     "exact": 31,
+     "within_0_5": 68,
+     "within_1_0": 84,
+     "more_than_1_0": 13
+    },
+    "task_1": {
+     "n": 51,
+     "mae": 0.45098039215686275,
+     "bias": -0.2549019607843137,
+     "exact": 18,
+     "within_0_5": 42,
+     "within_1_0": 48,
+     "more_than_1_0": 3
+    },
+    "task_2": {
+     "n": 46,
+     "mae": 0.6956521739130435,
+     "bias": -0.5217391304347826,
+     "exact": 13,
+     "within_0_5": 26,
+     "within_1_0": 36,
+     "more_than_1_0": 10
+    },
+    "academic": {
+     "n": 54,
+     "mae": 0.6111111111111112,
+     "bias": -0.42592592592592593,
+     "exact": 16,
+     "within_0_5": 35,
+     "within_1_0": 46,
+     "more_than_1_0": 8
+    },
+    "general_training": {
+     "n": 43,
+     "mae": 0.5116279069767442,
+     "bias": -0.32558139534883723,
+     "exact": 15,
+     "within_0_5": 33,
+     "within_1_0": 38,
+     "more_than_1_0": 5
+    },
+    "recent_cambridge_20_21": {
+     "n": 32,
+     "mae": 0.6875,
+     "bias": -0.5625,
+     "exact": 6,
+     "within_0_5": 20,
+     "within_1_0": 26,
+     "more_than_1_0": 6
+    },
+    "by_source": {
+     "Cambridge IELTS 18 Academic": {
+      "n": 2,
+      "mae": 0.25,
+      "bias": -0.25,
+      "exact": 1,
+      "within_0_5": 2,
+      "within_1_0": 2,
+      "more_than_1_0": 0
+     },
+     "Cambridge IELTS 19 Academic": {
+      "n": 8,
+      "mae": 0.375,
+      "bias": -0.375,
+      "exact": 4,
+      "within_0_5": 6,
+      "within_1_0": 8,
+      "more_than_1_0": 0
+     },
+     "Cambridge IELTS 19 General Training": {
+      "n": 8,
+      "mae": 0.3125,
+      "bias": -0.1875,
+      "exact": 3,
+      "within_0_5": 8,
+      "within_1_0": 8,
+      "more_than_1_0": 0
+     },
+     "Cambridge IELTS 20 Academic": {
+      "n": 8,
+      "mae": 0.5625,
+      "bias": -0.5625,
+      "exact": 1,
+      "within_0_5": 7,
+      "within_1_0": 7,
+      "more_than_1_0": 1
+     },
+     "Cambridge IELTS 20 General Training": {
+      "n": 8,
+      "mae": 0.5,
+      "bias": -0.25,
+      "exact": 3,
+      "within_0_5": 6,
+      "within_1_0": 7,
+      "more_than_1_0": 1
+     },
+     "Cambridge IELTS 21 Academic": {
+      "n": 8,
+      "mae": 0.9375,
+      "bias": -0.9375,
+      "exact": 1,
+      "within_0_5": 2,
+      "within_1_0": 6,
+      "more_than_1_0": 2
+     },
+     "Cambridge IELTS 21 General Training": {
+      "n": 8,
+      "mae": 0.75,
+      "bias": -0.5,
+      "exact": 1,
+      "within_0_5": 5,
+      "within_1_0": 6,
+      "more_than_1_0": 2
+     },
+     "IELTS.org Academic Writing sample tasks (2023)": {
+      "n": 12,
+      "mae": 0.75,
+      "bias": -0.75,
+      "exact": 3,
+      "within_0_5": 7,
+      "within_1_0": 9,
+      "more_than_1_0": 3
+     },
+     "IELTS.org General Training Writing sample tasks (2023)": {
+      "n": 11,
+      "mae": 0.7727272727272727,
+      "bias": -0.5909090909090909,
+      "exact": 2,
+      "within_0_5": 6,
+      "within_1_0": 9,
+      "more_than_1_0": 2
+     },
+     "IELTS.org computer-delivered Academic Writing samples": {
+      "n": 4,
+      "mae": 0.625,
+      "bias": -0.125,
+      "exact": 2,
+      "within_0_5": 2,
+      "within_1_0": 3,
+      "more_than_1_0": 1
+     },
+     "Official IELTS Practice Materials Volume 1": {
+      "n": 10,
+      "mae": 0.25,
+      "bias": 0.05,
+      "exact": 7,
+      "within_0_5": 8,
+      "within_1_0": 10,
+      "more_than_1_0": 0
+     },
+     "Official IELTS Practice Materials Volume 2": {
+      "n": 10,
+      "mae": 0.45,
+      "bias": 0.15,
+      "exact": 3,
+      "within_0_5": 9,
+      "within_1_0": 9,
+      "more_than_1_0": 1
+     }
+    }
+   },
+   "chatgpt": {
+    "all": {
+     "n": 97,
+     "mae": 0.711340206185567,
+     "bias": -0.6288659793814433,
+     "exact": 20,
+     "within_0_5": 57,
+     "within_1_0": 83,
+     "more_than_1_0": 14
+    },
+    "task_1": {
+     "n": 51,
+     "mae": 0.6176470588235294,
+     "bias": -0.5588235294117647,
+     "exact": 12,
+     "within_0_5": 35,
+     "within_1_0": 46,
+     "more_than_1_0": 5
+    },
+    "task_2": {
+     "n": 46,
+     "mae": 0.8152173913043478,
+     "bias": -0.7065217391304348,
+     "exact": 8,
+     "within_0_5": 22,
+     "within_1_0": 37,
+     "more_than_1_0": 9
+    },
+    "academic": {
+     "n": 54,
+     "mae": 0.7037037037037037,
+     "bias": -0.6111111111111112,
+     "exact": 14,
+     "within_0_5": 32,
+     "within_1_0": 44,
+     "more_than_1_0": 10
+    },
+    "general_training": {
+     "n": 43,
+     "mae": 0.7209302325581395,
+     "bias": -0.6511627906976745,
+     "exact": 6,
+     "within_0_5": 25,
+     "within_1_0": 39,
+     "more_than_1_0": 4
+    },
+    "recent_cambridge_20_21": {
+     "n": 32,
+     "mae": 0.75,
+     "bias": -0.75,
+     "exact": 4,
+     "within_0_5": 17,
+     "within_1_0": 28,
+     "more_than_1_0": 4
+    },
+    "by_source": {
+     "Cambridge IELTS 18 Academic": {
+      "n": 2,
+      "mae": 0.5,
+      "bias": -0.5,
+      "exact": 0,
+      "within_0_5": 2,
+      "within_1_0": 2,
+      "more_than_1_0": 0
+     },
+     "Cambridge IELTS 19 Academic": {
+      "n": 8,
+      "mae": 0.5625,
+      "bias": -0.5625,
+      "exact": 1,
+      "within_0_5": 6,
+      "within_1_0": 8,
+      "more_than_1_0": 0
+     },
+     "Cambridge IELTS 19 General Training": {
+      "n": 8,
+      "mae": 0.5625,
+      "bias": -0.5625,
+      "exact": 1,
+      "within_0_5": 6,
+      "within_1_0": 8,
+      "more_than_1_0": 0
+     },
+     "Cambridge IELTS 20 Academic": {
+      "n": 8,
+      "mae": 0.6875,
+      "bias": -0.6875,
+      "exact": 1,
+      "within_0_5": 5,
+      "within_1_0": 7,
+      "more_than_1_0": 1
+     },
+     "Cambridge IELTS 20 General Training": {
+      "n": 8,
+      "mae": 0.6875,
+      "bias": -0.6875,
+      "exact": 1,
+      "within_0_5": 5,
+      "within_1_0": 7,
+      "more_than_1_0": 1
+     },
+     "Cambridge IELTS 21 Academic": {
+      "n": 8,
+      "mae": 1.0,
+      "bias": -1.0,
+      "exact": 0,
+      "within_0_5": 3,
+      "within_1_0": 6,
+      "more_than_1_0": 2
+     },
+     "Cambridge IELTS 21 General Training": {
+      "n": 8,
+      "mae": 0.625,
+      "bias": -0.625,
+      "exact": 2,
+      "within_0_5": 4,
+      "within_1_0": 8,
+      "more_than_1_0": 0
+     },
+     "IELTS.org Academic Writing sample tasks (2023)": {
+      "n": 12,
+      "mae": 1.0833333333333333,
+      "bias": -1.0833333333333333,
+      "exact": 3,
+      "within_0_5": 4,
+      "within_1_0": 6,
+      "more_than_1_0": 6
+     },
+     "IELTS.org General Training Writing sample tasks (2023)": {
+      "n": 11,
+      "mae": 1.0909090909090908,
+      "bias": -0.9090909090909091,
+      "exact": 1,
+      "within_0_5": 3,
+      "within_1_0": 8,
+      "more_than_1_0": 3
+     },
+     "IELTS.org computer-delivered Academic Writing samples": {
+      "n": 4,
+      "mae": 0.25,
+      "bias": -0.25,
+      "exact": 3,
+      "within_0_5": 3,
+      "within_1_0": 4,
+      "more_than_1_0": 0
+     },
+     "Official IELTS Practice Materials Volume 1": {
+      "n": 10,
+      "mae": 0.5,
+      "bias": -0.2,
+      "exact": 2,
+      "within_0_5": 8,
+      "within_1_0": 10,
+      "more_than_1_0": 0
+     },
+     "Official IELTS Practice Materials Volume 2": {
+      "n": 10,
+      "mae": 0.4,
+      "bias": -0.1,
+      "exact": 5,
+      "within_0_5": 8,
+      "within_1_0": 9,
+      "more_than_1_0": 1
+     }
+    }
+   },
+   "engnovate": {
+    "all": {
+     "n": 97,
+     "mae": 0.9381443298969072,
+     "bias": -0.8556701030927835,
+     "exact": 11,
+     "within_0_5": 38,
+     "within_1_0": 71,
+     "more_than_1_0": 26
+    },
+    "task_1": {
+     "n": 51,
+     "mae": 0.7549019607843137,
+     "bias": -0.6764705882352942,
+     "exact": 9,
+     "within_0_5": 26,
+     "within_1_0": 44,
+     "more_than_1_0": 7
+    },
+    "task_2": {
+     "n": 46,
+     "mae": 1.141304347826087,
+     "bias": -1.0543478260869565,
+     "exact": 2,
+     "within_0_5": 12,
+     "within_1_0": 27,
+     "more_than_1_0": 19
+    },
+    "academic": {
+     "n": 54,
+     "mae": 0.8703703703703703,
+     "bias": -0.7407407407407407,
+     "exact": 8,
+     "within_0_5": 23,
+     "within_1_0": 43,
+     "more_than_1_0": 11
+    },
+    "general_training": {
+     "n": 43,
+     "mae": 1.0232558139534884,
+     "bias": -1.0,
+     "exact": 3,
+     "within_0_5": 15,
+     "within_1_0": 28,
+     "more_than_1_0": 15
+    },
+    "recent_cambridge_20_21": {
+     "n": 32,
+     "mae": 1.015625,
+     "bias": -0.890625,
+     "exact": 2,
+     "within_0_5": 13,
+     "within_1_0": 20,
+     "more_than_1_0": 12
+    },
+    "by_source": {
+     "Cambridge IELTS 18 Academic": {
+      "n": 2,
+      "mae": 0.0,
+      "bias": 0.0,
+      "exact": 2,
+      "within_0_5": 2,
+      "within_1_0": 2,
+      "more_than_1_0": 0
+     },
+     "Cambridge IELTS 19 Academic": {
+      "n": 8,
+      "mae": 0.6875,
+      "bias": -0.5625,
+      "exact": 1,
+      "within_0_5": 5,
+      "within_1_0": 7,
+      "more_than_1_0": 1
+     },
+     "Cambridge IELTS 19 General Training": {
+      "n": 8,
+      "mae": 1.125,
+      "bias": -1.125,
+      "exact": 0,
+      "within_0_5": 1,
+      "within_1_0": 6,
+      "more_than_1_0": 2
+     },
+     "Cambridge IELTS 20 Academic": {
+      "n": 8,
+      "mae": 0.875,
+      "bias": -0.875,
+      "exact": 1,
+      "within_0_5": 3,
+      "within_1_0": 6,
+      "more_than_1_0": 2
+     },
+     "Cambridge IELTS 20 General Training": {
+      "n": 8,
+      "mae": 0.9375,
+      "bias": -0.9375,
+      "exact": 0,
+      "within_0_5": 3,
+      "within_1_0": 6,
+      "more_than_1_0": 2
+     },
+     "Cambridge IELTS 21 Academic": {
+      "n": 8,
+      "mae": 1.1875,
+      "bias": -0.8125,
+      "exact": 0,
+      "within_0_5": 3,
+      "within_1_0": 4,
+      "more_than_1_0": 4
+     },
+     "Cambridge IELTS 21 General Training": {
+      "n": 8,
+      "mae": 1.0625,
+      "bias": -0.9375,
+      "exact": 1,
+      "within_0_5": 4,
+      "within_1_0": 4,
+      "more_than_1_0": 4
+     },
+     "IELTS.org Academic Writing sample tasks (2023)": {
+      "n": 12,
+      "mae": 1.1666666666666667,
+      "bias": -1.1666666666666667,
+      "exact": 2,
+      "within_0_5": 2,
+      "within_1_0": 8,
+      "more_than_1_0": 4
+     },
+     "IELTS.org General Training Writing sample tasks (2023)": {
+      "n": 11,
+      "mae": 1.1818181818181819,
+      "bias": -1.1818181818181819,
+      "exact": 1,
+      "within_0_5": 4,
+      "within_1_0": 4,
+      "more_than_1_0": 7
+     },
+     "IELTS.org computer-delivered Academic Writing samples": {
+      "n": 4,
+      "mae": 0.875,
+      "bias": -0.625,
+      "exact": 0,
+      "within_0_5": 1,
+      "within_1_0": 4,
+      "more_than_1_0": 0
+     },
+     "Official IELTS Practice Materials Volume 1": {
+      "n": 10,
+      "mae": 0.65,
+      "bias": -0.65,
+      "exact": 2,
+      "within_0_5": 5,
+      "within_1_0": 10,
+      "more_than_1_0": 0
+     },
+     "Official IELTS Practice Materials Volume 2": {
+      "n": 10,
+      "mae": 0.7,
+      "bias": -0.5,
+      "exact": 1,
+      "within_0_5": 5,
+      "within_1_0": 10,
+      "more_than_1_0": 0
+     }
+    }
+   },
+   "writing9": {
+    "all": {
+     "n": 97,
+     "mae": 1.7216494845360826,
+     "bias": -1.577319587628866,
+     "exact": 1,
+     "within_0_5": 19,
+     "within_1_0": 34,
+     "more_than_1_0": 63
+    },
+    "task_1": {
+     "n": 51,
+     "mae": 1.5098039215686274,
+     "bias": -1.2745098039215685,
+     "exact": 1,
+     "within_0_5": 13,
+     "within_1_0": 23,
+     "more_than_1_0": 28
+    },
+    "task_2": {
+     "n": 46,
+     "mae": 1.9565217391304348,
+     "bias": -1.9130434782608696,
+     "exact": 0,
+     "within_0_5": 6,
+     "within_1_0": 11,
+     "more_than_1_0": 35
+    },
+    "academic": {
+     "n": 54,
+     "mae": 1.7037037037037037,
+     "bias": -1.4814814814814814,
+     "exact": 1,
+     "within_0_5": 13,
+     "within_1_0": 22,
+     "more_than_1_0": 32
+    },
+    "general_training": {
+     "n": 43,
+     "mae": 1.744186046511628,
+     "bias": -1.697674418604651,
+     "exact": 0,
+     "within_0_5": 6,
+     "within_1_0": 12,
+     "more_than_1_0": 31
+    },
+    "recent_cambridge_20_21": {
+     "n": 32,
+     "mae": 2.046875,
+     "bias": -2.015625,
+     "exact": 0,
+     "within_0_5": 2,
+     "within_1_0": 5,
+     "more_than_1_0": 27
+    },
+    "by_source": {
+     "Cambridge IELTS 18 Academic": {
+      "n": 2,
+      "mae": 1.0,
+      "bias": -0.5,
+      "exact": 0,
+      "within_0_5": 1,
+      "within_1_0": 1,
+      "more_than_1_0": 1
+     },
+     "Cambridge IELTS 19 Academic": {
+      "n": 8,
+      "mae": 1.5625,
+      "bias": -1.3125,
+      "exact": 1,
+      "within_0_5": 1,
+      "within_1_0": 3,
+      "more_than_1_0": 5
+     },
+     "Cambridge IELTS 19 General Training": {
+      "n": 8,
+      "mae": 1.1875,
+      "bias": -1.1875,
+      "exact": 0,
+      "within_0_5": 2,
+      "within_1_0": 4,
+      "more_than_1_0": 4
+     },
+     "Cambridge IELTS 20 Academic": {
+      "n": 8,
+      "mae": 2.0625,
+      "bias": -2.0625,
+      "exact": 0,
+      "within_0_5": 1,
+      "within_1_0": 1,
+      "more_than_1_0": 7
+     },
+     "Cambridge IELTS 20 General Training": {
+      "n": 8,
+      "mae": 2.0,
+      "bias": -2.0,
+      "exact": 0,
+      "within_0_5": 0,
+      "within_1_0": 2,
+      "more_than_1_0": 6
+     },
+     "Cambridge IELTS 21 Academic": {
+      "n": 8,
+      "mae": 2.125,
+      "bias": -2.0,
+      "exact": 0,
+      "within_0_5": 1,
+      "within_1_0": 2,
+      "more_than_1_0": 6
+     },
+     "Cambridge IELTS 21 General Training": {
+      "n": 8,
+      "mae": 2.0,
+      "bias": -2.0,
+      "exact": 0,
+      "within_0_5": 0,
+      "within_1_0": 0,
+      "more_than_1_0": 8
+     },
+     "IELTS.org Academic Writing sample tasks (2023)": {
+      "n": 12,
+      "mae": 2.125,
+      "bias": -1.9583333333333333,
+      "exact": 0,
+      "within_0_5": 2,
+      "within_1_0": 4,
+      "more_than_1_0": 8
+     },
+     "IELTS.org General Training Writing sample tasks (2023)": {
+      "n": 11,
+      "mae": 2.0454545454545454,
+      "bias": -1.8636363636363635,
+      "exact": 0,
+      "within_0_5": 1,
+      "within_1_0": 3,
+      "more_than_1_0": 8
+     },
+     "IELTS.org computer-delivered Academic Writing samples": {
+      "n": 4,
+      "mae": 1.5,
+      "bias": -1.25,
+      "exact": 0,
+      "within_0_5": 2,
+      "within_1_0": 2,
+      "more_than_1_0": 2
+     },
+     "Official IELTS Practice Materials Volume 1": {
+      "n": 10,
+      "mae": 1.05,
+      "bias": -0.85,
+      "exact": 0,
+      "within_0_5": 5,
+      "within_1_0": 6,
+      "more_than_1_0": 4
+     },
+     "Official IELTS Practice Materials Volume 2": {
+      "n": 10,
+      "mae": 1.3,
+      "bias": -1.0,
+      "exact": 0,
+      "within_0_5": 3,
+      "within_1_0": 6,
+      "more_than_1_0": 4
+     }
+    }
+   }
+  },
+  "paired_mae_differences": [
+   {
+    "a": "ielts_writing_practice",
+    "b": "ieltswritingchecker_org",
+    "mae_difference": -0.09621993127147767,
+    "ci95": [
+     -0.1941580756013746,
+     0.005154639175257722
+    ],
+    "a_closer": 46,
+    "tie": 21,
+    "b_closer": 30
+   },
+   {
+    "a": "ielts_writing_practice",
+    "b": "chatgpt",
+    "mae_difference": -0.24054982817869425,
+    "ci95": [
+     -0.35051546391752575,
+     -0.13058419243986255
+    ],
+    "a_closer": 56,
+    "tie": 18,
+    "b_closer": 23
+   },
+   {
+    "a": "ielts_writing_practice",
+    "b": "engnovate",
+    "mae_difference": -0.46735395189003415,
+    "ci95": [
+     -0.5962199312714775,
+     -0.3384879725085911
+    ],
+    "a_closer": 69,
+    "tie": 12,
+    "b_closer": 16
+   },
+   {
+    "a": "ielts_writing_practice",
+    "b": "writing9",
+    "mae_difference": -1.2508591065292096,
+    "ci95": [
+     -1.4553264604810996,
+     -1.0567010309278349
+    ],
+    "a_closer": 85,
+    "tie": 2,
+    "b_closer": 10
+   },
+   {
+    "a": "ieltswritingchecker_org",
+    "b": "chatgpt",
+    "mae_difference": -0.14432989690721648,
+    "ci95": [
+     -0.23195876288659795,
+     -0.05670103092783505
+    ],
+    "a_closer": 37,
+    "tie": 43,
+    "b_closer": 17
+   },
+   {
+    "a": "ieltswritingchecker_org",
+    "b": "engnovate",
+    "mae_difference": -0.3711340206185567,
+    "ci95": [
+     -0.4793814432989691,
+     -0.26288659793814434
+    ],
+    "a_closer": 58,
+    "tie": 29,
+    "b_closer": 10
+   },
+   {
+    "a": "ieltswritingchecker_org",
+    "b": "writing9",
+    "mae_difference": -1.1546391752577319,
+    "ci95": [
+     -1.3298969072164948,
+     -0.9742268041237113
+    ],
+    "a_closer": 84,
+    "tie": 7,
+    "b_closer": 6
+   },
+   {
+    "a": "chatgpt",
+    "b": "engnovate",
+    "mae_difference": -0.2268041237113402,
+    "ci95": [
+     -0.32989690721649484,
+     -0.12371134020618557
+    ],
+    "a_closer": 51,
+    "tie": 32,
+    "b_closer": 14
+   },
+   {
+    "a": "chatgpt",
+    "b": "writing9",
+    "mae_difference": -1.0103092783505154,
+    "ci95": [
+     -1.1597938144329898,
+     -0.8556701030927835
+    ],
+    "a_closer": 82,
+    "tie": 11,
+    "b_closer": 4
+   },
+   {
+    "a": "engnovate",
+    "b": "writing9",
+    "mae_difference": -0.7835051546391752,
+    "ci95": [
+     -0.9742268041237113,
+     -0.6030927835051546
+    ],
+    "a_closer": 69,
+    "tie": 12,
+    "b_closer": 16
+   }
+  ]
  }
 }
